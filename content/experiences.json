@@ -1,0 +1,44 @@
+{
+  "experiences": [
+    {
+      "name": "자수테라피체험",
+      "en": "Embroidery Therapy",
+      "price": "30,000원~100,000원",
+      "desc": "",
+      "time": "",
+      "people": "",
+      "photo": "",
+      "show": true
+    },
+    {
+      "name": "소반체험",
+      "en": "Soban",
+      "price": "15,000원",
+      "desc": "",
+      "time": "",
+      "people": "",
+      "photo": "",
+      "show": true
+    },
+    {
+      "name": "염색체험",
+      "en": "Dyeing",
+      "price": "30,000원",
+      "desc": "",
+      "time": "",
+      "people": "",
+      "photo": "",
+      "show": true
+    },
+    {
+      "name": "속편한 하얀민들레 도시락",
+      "en": "Dandelion Lunchbox",
+      "price": "20,000원",
+      "desc": "",
+      "time": "",
+      "people": "",
+      "photo": "",
+      "show": true
+    }
+  ]
+}

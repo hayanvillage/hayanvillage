@@ -1,0 +1,98 @@
+{
+  "gallery": [
+    {
+      "category": "자연 풍경",
+      "photo": "",
+      "caption": "",
+      "shape": "가로"
+    },
+    {
+      "category": "숙박시설",
+      "photo": "",
+      "caption": "",
+      "shape": "세로"
+    },
+    {
+      "category": "체험 활동",
+      "photo": "",
+      "caption": "",
+      "shape": "정사각"
+    },
+    {
+      "category": "계절 풍경",
+      "photo": "",
+      "caption": "",
+      "shape": "세로"
+    },
+    {
+      "category": "숙박시설",
+      "photo": "",
+      "caption": "",
+      "shape": "정사각"
+    },
+    {
+      "category": "자연 풍경",
+      "photo": "",
+      "caption": "",
+      "shape": "가로"
+    },
+    {
+      "category": "체험 활동",
+      "photo": "",
+      "caption": "",
+      "shape": "세로"
+    },
+    {
+      "category": "방문객",
+      "photo": "",
+      "caption": "",
+      "shape": "정사각"
+    },
+    {
+      "category": "계절 풍경",
+      "photo": "",
+      "caption": "",
+      "shape": "가로"
+    },
+    {
+      "category": "체험 활동",
+      "photo": "",
+      "caption": "",
+      "shape": "정사각"
+    },
+    {
+      "category": "자연 풍경",
+      "photo": "",
+      "caption": "",
+      "shape": "세로"
+    },
+    {
+      "category": "방문객",
+      "photo": "",
+      "caption": "",
+      "shape": "가로"
+    }
+  ],
+  "seasons": [
+    {
+      "en": "Spring",
+      "title": "봄",
+      "photo": ""
+    },
+    {
+      "en": "Summer",
+      "title": "여름",
+      "photo": ""
+    },
+    {
+      "en": "Autumn",
+      "title": "가을",
+      "photo": ""
+    },
+    {
+      "en": "Winter",
+      "title": "겨울",
+      "photo": ""
+    }
+  ]
+}

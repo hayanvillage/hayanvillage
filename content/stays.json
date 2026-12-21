@@ -1,0 +1,46 @@
+{
+  "stays": [
+    {
+      "name": "한지붕 세가족",
+      "en": "One Roof, Three Families",
+      "desc": "",
+      "weekdayLabel": "평일",
+      "weekday": "600,000원",
+      "weekendLabel": "주말(금·토·일) · 공휴일",
+      "weekend": "700,000원",
+      "max": "8명",
+      "extra": "1인당 30,000원",
+      "photo": "",
+      "photos": [],
+      "show": true
+    },
+    {
+      "name": "한지붕 두가족",
+      "en": "One Roof, Two Families",
+      "desc": "",
+      "weekdayLabel": "평일",
+      "weekday": "450,000원",
+      "weekendLabel": "주말(금·토·일) · 공휴일",
+      "weekend": "500,000원",
+      "max": "6명",
+      "extra": "1인당 30,000원",
+      "photo": "",
+      "photos": [],
+      "show": true
+    },
+    {
+      "name": "사랑채",
+      "en": "Sarangchae",
+      "desc": "",
+      "weekdayLabel": "주중",
+      "weekday": "200,000원",
+      "weekendLabel": "주말 · 공휴일",
+      "weekend": "250,000원",
+      "max": "4명",
+      "extra": "인원 추가 불가",
+      "photo": "",
+      "photos": [],
+      "show": true
+    }
+  ]
+}

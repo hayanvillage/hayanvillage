@@ -1,0 +1,63 @@
+{
+  "hero": {
+    "kicker": "하얀민들레마을 · THE INOK",
+    "title": "자연에 머물고,\n일상에서 벗어나다",
+    "subtitle": "Stay in nature, step away from the everyday.",
+    "note": "소수 정예 예약제 · 예약 후 방문해 주세요",
+    "photos": []
+  },
+  "about": {
+    "en": "About the Village",
+    "title": "자연이 가장 느리게 흐르는 곳,\n손으로 마음을 돌보는 마을",
+    "body": "하얀민들레마을은 자수, 소반, 로컬음식, 치유체험을 통해 몸과 마음을 쉬어 가게 하는 체험공간입니다.\n\n마을의 한옥 숙소와 공간은 숙박·공간 브랜드 더인옥 THE INOK이 맡고 있습니다. 모든 체험과 숙박은 소수 정예 예약제로 운영합니다.",
+    "photo1": "",
+    "photo2": "",
+    "story": [
+      {
+        "en": "Craft",
+        "title": "자수와 소반",
+        "text": "손으로 만들며 마음을 돌보는 시간.",
+        "photo": ""
+      },
+      {
+        "en": "Local Table",
+        "title": "로컬음식",
+        "text": "속이 편안한 하얀민들레 도시락.",
+        "photo": ""
+      },
+      {
+        "en": "THE INOK",
+        "title": "더인옥에서의 하룻밤",
+        "text": "한옥에서 보내는 느린 밤과 아침.",
+        "photo": ""
+      }
+    ]
+  },
+  "sections": {
+    "stay": {
+      "en": "Stay · THE INOK",
+      "title": "더인옥에서 머무는 밤",
+      "intro": "하얀민들레마을의 숙박 브랜드 더인옥 THE INOK의 한옥 숙소 3곳입니다. 모든 요금은 1박 기준이며, 예약 가능 날짜는 네이버 예약에서 확인해 주세요."
+    },
+    "experience": {
+      "en": "Experience",
+      "title": "손끝으로 만나는 마을의 시간",
+      "intro": "자수, 소반, 로컬음식으로 몸과 마음을 쉬어 가는 체험입니다. 모든 체험은 소수 정예 예약제로 운영하며, 예약 없이는 입장할 수 없습니다."
+    },
+    "seasons": {
+      "en": "Seasons",
+      "title": "계절마다 다른 얼굴의 마을",
+      "intro": "산자락과 한옥 마당에 계절이 차례로 머뭅니다."
+    },
+    "gallery": {
+      "en": "Gallery",
+      "title": "마을의 장면들",
+      "intro": "사진을 누르면 크게 볼 수 있습니다."
+    },
+    "reserve": {
+      "en": "Reservation",
+      "title": "예약과 문의",
+      "intro": "하얀민들레마을과 더인옥 THE INOK의 숙박·체험 예약은 네이버 예약에서 받고 있습니다."
+    }
+  }
+}

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하얀민들레마을 · THE INOK</title>
+<meta name="claude:search" content="충청북도 보은 하얀민들레마을의 공식 홈페이지 시안입니다. 숙박·공간 브랜드 더인옥 THE INOK의 숙소(한지붕 세가족, 한지붕 두가족, 사랑채)와 요금, 소반·염색·자수테라피·도시락 체험, 계절 풍경, 갤러리와 네이버 예약 연결을 담은 프리미엄 체험마을 웹사이트입니다. 밝은 아이보리, 라이트 민트, 더스티 블루, 세이지 그린 색감에 실제 사진을 넣을 큰 사진 영역과 확대 갤러리가 있습니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--btn:#5E7A6B;--ts:1;color-scheme:light dark;--bg:light-dark(#FAFAF6,#151b1a);--paper:light-dark(#F1F2EC,#1b2221);--mint:light-dark(#DCE9DF,#1d2b24);--mint2:light-dark(#CFE0D4,#24362d);--blue:light-dark(#E4EDEF,#1a2528);--blue2:light-dark(#B8CDD2,#2a3c41);--dblue:light-dark(#5E7A6B,#a9c4b4);--dblue2:#4E6A5B;--sage:#8FA99A;--sage2:light-dark(var(--btn),#a9c4b4);--ink:light-dark(#343B3A,#e9ece6);--mute:light-dark(#69716F,#a3ada9);--line:light-dark(#DFE3DC,#2d3836);--serif:"Nanum Myeongjo",serif;--en:"Cormorant Garamond",serif;--wrap:min(1240px,100% - 40px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "Pretendard Variable",Pretendard,system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+img{max-width:100%;display:block}a{color:inherit}button{font:inherit;cursor:pointer}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.25;margin:0;letter-spacing:-.01em}
+.wrap{width:var(--wrap);margin-inline:auto}
+.en{font-family:var(--en);font-style:italic;font-weight:400;color:var(--dblue);font-size:1.25rem}
+.sec{padding:clamp(80px,11vw,150px) 0}
+.sh{display:grid;gap:14px;margin-bottom:clamp(40px,6vw,72px)}.sh h2{font-size:calc(clamp(30px,4.2vw,48px) * var(--ts))}.sh p{color:var(--mute);margin:0;max-width:34em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 28px;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;text-decoration:none;font-weight:600;font-size:15px;transition:background .35s,color .35s,border-color .35s,transform .35s,box-shadow .35s}
+.btn:hover{transform:translateY(-2px)}.btn.pri{background:var(--btn);border-color:var(--btn);color:#fff}.btn.pri:hover{background:color-mix(in srgb,var(--btn) 84%,#000);border-color:color-mix(in srgb,var(--btn) 84%,#000);box-shadow:0 10px 24px rgba(78,106,91,.25)}
+.btn .ar{transition:transform .35s}.btn:hover .ar{transform:translateX(4px)}
+:focus-visible{outline:2px solid var(--dblue);outline-offset:3px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s ease}.rv.in{opacity:1;transform:none}
+.slot{position:relative;overflow:hidden;background:var(--mint)}.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.slot.t1{background:var(--blue)}.slot.t2{background:var(--mint2)}.slot.t3{background:var(--blue2)}.slot.t4{background:var(--paper)}
+.slot .hint{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:8px;color:var(--sage2);font-size:13px;text-align:center;padding:12px;opacity:.75}
+.slot .hint svg{width:30px;height:30px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:50;color:var(--ink);transition:background .45s,color .45s,box-shadow .45s}
+header.light{color:#fff}
+header.solid{background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.nav{width:var(--wrap);margin:auto;height:76px;display:flex;align-items:center;gap:28px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.logo b{font-family:var(--serif);font-size:20px;font-weight:800;letter-spacing:-.02em}.logo small{display:block;font-family:var(--en);font-style:italic;font-size:13px;opacity:.75;line-height:1}
+.menu{display:flex;gap:30px;list-style:none;margin:0;padding:0}.menu a{text-decoration:none;font-size:14.5px;font-weight:500;opacity:.88;position:relative;padding:6px 0}
+.menu a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:currentColor;transition:right .4s}.menu a:hover::after{right:0}
+.nav .btn{min-height:42px;padding:0 20px;font-size:14px}
+.burger{display:none;width:44px;height:44px;border:0;background:none;color:inherit;padding:10px}.burger i{display:block;height:1.5px;background:currentColor;margin:6px 0}
+.drawer{position:fixed;inset:0;z-index:60;background:var(--mint);color:var(--ink);display:flex;flex-direction:column;padding:96px 28px 40px;transform:translateX(100%);transition:transform .5s cubic-bezier(.7,0,.2,1)}
+.drawer.open{transform:none}.drawer a.m{font-family:var(--serif);font-size:30px;text-decoration:none;padding:10px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline}
+.drawer a.m span{font-family:var(--en);font-style:italic;font-size:16px;color:var(--dblue)}
+.drawer .x{position:absolute;top:16px;right:16px;width:48px;height:48px;border:0;background:none;color:inherit;font-size:30px}
+.drawer .foot{margin-top:auto;display:grid;gap:12px}
+@media(max-width:960px){.menu,.nav>.btn{display:none}.burger{display:block}}
+</style>
+<header id="hd">
+  <nav class="nav" aria-label="주 메뉴">
+    <a class="logo" href="#top" aria-label="하얀민들레마을 홈">
+      <svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="20" cy="15" r="9" stroke-dasharray="1.2 2.4"/><circle cx="20" cy="15" r="2.2" fill="currentColor"/><path d="M20 17v20M20 30c-4-1-7-4-8-8M20 27c3-1 6-3 7-7"/></g></svg>
+      <span><b>하얀민들레마을</b><small>with THE INOK · 더인옥</small></span>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#about">마을 이야기</a></li><li><a href="#stay">머무름</a></li><li><a href="#experience">체험</a></li><li><a href="#life">마을의 계절</a></li><li><a href="#gallery">갤러리</a></li><li><a href="#reserve">예약 안내</a></li>
+    </ul>
+    <a class="btn pri book" href="#">예약하기</a>
+    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false"><i></i><i></i><i></i></button>
+  </nav>
+</header>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <button class="x" id="dx" aria-label="메뉴 닫기">×</button>
+  <div id="dlinks"><a class="m" href="#about">마을 이야기 <span>About</span></a>
+  <a class="m" href="#stay">머무름 <span>Stay</span></a>
+  <a class="m" href="#experience">체험 <span>Experience</span></a>
+  <a class="m" href="#life">마을의 계절 <span>Seasons</span></a>
+  <a class="m" href="#gallery">갤러리 <span>Gallery</span></a>
+  <a class="m" href="#reserve">예약 안내 <span>Reservation</span></a></div>
+  <div class="foot"><a class="btn pri book" href="#">네이버로 예약하기</a><a class="btn tel" href="#">전화 문의</a></div>
+</div>
+
+<main id="home">
+<style>
+.hero{position:relative;height:100svh;min-height:620px;overflow:hidden;background:linear-gradient(135deg,var(--mint) 0%,var(--blue) 100%)}
+.slides{position:absolute;inset:0}.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease}.slide.on{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 9s linear}.slide.on img{transform:scale(1)}
+.hero .frame{position:absolute;inset:96px max(20px,calc((100% - 1240px)/2)) 40px auto;width:min(46%,600px);border:1px dashed color-mix(in srgb,var(--dblue) 45%,transparent);display:grid;place-content:center;justify-items:center;gap:10px;color:var(--dblue2);font-size:14px;text-align:center;padding:20px}
+.hero .frame svg{width:40px;height:40px;opacity:.7}.hero .frame small{opacity:.7}
+.hero.has-photo .frame{display:none}
+.hero.has-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,28,30,.4),rgba(20,28,30,0) 25%),linear-gradient(100deg,rgba(20,28,30,.6),rgba(20,28,30,.1) 60%),linear-gradient(0deg,rgba(20,28,30,.45),transparent 40%);pointer-events:none}
+.hcopy{position:relative;z-index:3;height:100%;width:var(--wrap);margin:auto;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(90px,14vh,150px)}
+.hero.has-photo .hcopy{color:#fff}
+.hcopy .kick{font-family:var(--serif);font-size:clamp(15px,1.6vw,18px);margin-bottom:22px;display:flex;align-items:center;gap:14px;opacity:.9}.hcopy .kick::before{content:"";width:36px;height:1px;background:currentColor;opacity:.6}
+.hcopy h1{font-size:calc(clamp(40px,6.4vw,84px) * var(--ts));line-height:1.18;letter-spacing:-.025em;max-width:9.5em}
+.hcopy .en{font-size:clamp(19px,2.2vw,26px);margin:20px 0 38px;color:var(--dblue2)}.hero.has-photo .hcopy .en{color:#e4eef2}
+.hnote{margin:-22px 0 30px;font-size:14px;color:var(--mute)}.hero.has-photo .hnote{color:#eef3ef}
+.hbtns{display:flex;flex-wrap:wrap;gap:12px}.hbtns .btn.ghost{border-color:color-mix(in srgb,currentColor 40%,transparent);background:color-mix(in srgb,var(--bg) 35%,transparent);backdrop-filter:blur(6px)}
+.hero.has-photo .hbtns .btn.ghost{background:rgba(255,255,255,.08)}
+.hctl{position:absolute;z-index:3;right:max(20px,calc((100% - 1240px)/2));bottom:clamp(90px,14vh,150px);display:flex;align-items:center;gap:16px;font-family:var(--en);font-style:italic;font-size:18px}
+.hero.has-photo .hctl{color:#fff}.hctl button{width:44px;height:44px;border-radius:50%;border:1px solid color-mix(in srgb,currentColor 40%,transparent);background:transparent;color:inherit}
+.bar{width:90px;height:1px;background:color-mix(in srgb,currentColor 30%,transparent);position:relative}.bar b{position:absolute;inset:0 auto 0 0;background:currentColor;width:0}.bar b.run{animation:fill 7s linear forwards}@keyframes fill{to{width:100%}}
+.hctl.solo{display:none}
+@media(max-width:860px){.hero .frame{inset:88px 20px auto 20px;height:30svh;width:auto}.hctl{left:20px;right:auto;bottom:40px}.hcopy{padding-bottom:120px}}
+</style>
+<section class="hero" id="top" aria-label="메인 비주얼">
+  <div class="slides" id="slides"></div>
+  <div class="frame" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="5" width="18" height="14" rx="1.5"/><circle cx="12" cy="12" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg>메인 사진 영역<small>마을 풍경 실사진 · 가로 2400px 이상 권장</small></div>
+  <div class="hcopy">
+    <p class="kick" id="hKick">하얀민들레마을 · THE INOK</p>
+    <h1 id="hTitle">자연에 머물고,<br>일상에서 벗어나다</h1>
+    <p class="en" id="hEn">Stay in nature, step away from the everyday.</p>
+    <p class="hnote" id="hNote">소수 정예 예약제 · 예약 후 방문해 주세요</p>
+    <div class="hbtns"><a class="btn pri book" href="#">숙박 예약 <span class="ar">→</span></a><a class="btn ghost" href="#about">마을 둘러보기</a></div>
+  </div>
+  <div class="hctl" id="hctl"><span id="hnum">01</span><div class="bar"><b id="hbar"></b></div><span id="htot">01</span><button id="hprev" aria-label="이전 사진">←</button><button id="hnext" aria-label="다음 사진">→</button></div>
+</section>
+
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:center}
+.ab .pics{position:relative;aspect-ratio:4/4.6}.ab .p1{position:absolute;inset:0 22% 14% 0}.ab .p2{position:absolute;inset:auto 0 0 auto;width:48%;aspect-ratio:3/4;border:10px solid var(--bg)}
+.ab h2{font-size:calc(clamp(28px,3.1vw,40px) * var(--ts));margin:14px 0 26px}.ab p{color:var(--mute);margin:0 0 16px;max-width:30em}
+.story{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(70px,9vw,120px)}
+.story .slot{aspect-ratio:4/5;margin-bottom:22px}.story article:nth-child(2){margin-top:60px}
+.story h3{font-size:22px;margin:6px 0 10px}.story p{color:var(--mute);margin:0;font-size:15.5px}
+.story article:hover .slot img{transform:scale(1.05)}
+@media(max-width:860px){.ab{grid-template-columns:1fr}.story{grid-template-columns:1fr}.story article:nth-child(2){margin-top:0}.story .slot{aspect-ratio:16/10}}
+</style>
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="ab">
+      <div class="pics rv"><div class="slot p1" data-slot="about1" data-label="마을 전경 사진"></div><div class="slot t1 p2" data-slot="about2" data-label="마을 디테일 사진"></div></div>
+      <div class="rv">
+        <span class="en" id="aEn">About the Village</span>
+        <h2 id="aTitle">자연이 가장 느리게 흐르는 곳,<br>손으로 마음을 돌보는 마을</h2>
+        <div id="aBody"><p>하얀민들레마을은 자수, 소반, 로컬음식, 치유체험을 통해 몸과 마음을 쉬어 가게 하는 체험공간입니다.</p>
+        <p>마을의 한옥 숙소와 공간은 숙박·공간 브랜드 <b>더인옥 THE INOK</b>이 맡고 있습니다. 모든 체험과 숙박은 소수 정예 예약제로 운영합니다.</p></div>
+      </div>
+    </div>
+    <div class="story" id="story"></div>
+  </div>
+</section>
+
+<style>
+.stay{background:var(--mint)}
+.stay .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,30px)}
+.card{display:block;text-decoration:none;color:inherit}
+.card .slot{aspect-ratio:3/4;background:var(--bg)}.card:hover .slot img{transform:scale(1.06)}
+.card .meta{padding:22px 2px 0;display:flex;justify-content:space-between;gap:16px;align-items:start}
+.card h3{font-size:25px}.card p{margin:8px 0 0;font-size:15px;color:var(--mute)}
+.price{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 14px;margin-top:14px;font-size:14.5px}.price dt{color:var(--mute)}.price dd{margin:0;font-weight:600;text-align:right}.price .cap{grid-column:1/-1;margin-top:8px;padding-top:10px;border-top:1px solid var(--line);font-size:13.5px;color:var(--mute);font-weight:400;text-align:left}
+.card .meta>div{flex:1}
+.card .go{flex:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:background .35s,color .35s,border-color .35s}.card:hover .go{background:var(--btn);color:#fff;border-color:var(--btn)}
+@media(max-width:900px){.cards{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:none}.card{scroll-snap-align:start}.card .slot{aspect-ratio:4/5}}
+</style>
+<section class="sec stay" id="stay">
+  <div class="wrap">
+    <div data-sec="stay" class="top sh rv"><div style="display:grid;gap:14px"><span class="en">Stay · THE INOK</span><h2>더인옥에서 머무는 밤</h2><p>하얀민들레마을의 숙박 브랜드 더인옥 THE INOK의 한옥 숙소 3곳입니다. 모든 요금은 <b>1박 기준</b>이며, 예약 가능 날짜는 네이버 예약에서 확인해 주세요.</p></div><a class="btn pri book" href="#">숙소 예약하기 <span class="ar">→</span></a></div>
+    <div class="cards" id="stayCards"></div>
+  </div>
+</section>
+
+<style>
+.xgrid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+.xc{position:relative;grid-column:span 3;border:0;padding:0;background:none;text-align:left;color:var(--ink);display:block;overflow:hidden}
+.xc{grid-column:span 6}.xc .slot{aspect-ratio:16/11}.xc.big{grid-column:span 6;grid-row:span 2}.xc .slot{aspect-ratio:4/5;height:100%}.xc.big .slot{aspect-ratio:auto;min-height:100%}
+.xc.wide{grid-column:span 6}.xc.wide .slot{aspect-ratio:16/8}.xc.full{grid-column:span 12}.xc.full .slot{aspect-ratio:16/5}
+.xc .ov{position:absolute;left:14px;right:14px;bottom:14px;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);padding:16px 18px;display:flex;justify-content:space-between;align-items:end;gap:12px;transition:transform .45s}
+.xc:hover .ov{transform:translateY(-4px)}.xc:hover .slot img{transform:scale(1.07)}
+.xc .en{font-size:15px}.xc h3{font-size:clamp(18px,1.7vw,22px);margin:0}.xc.big h3{font-size:clamp(22px,2.4vw,30px)}
+.xc .more{flex:none;font-size:13px;color:var(--dblue2);white-space:nowrap;text-align:right}.xc .pr{display:block;font-weight:700;font-size:15px;color:var(--ink);margin-bottom:2px}
+.xc .slot .hint{place-content:start center;padding-top:22%}
+@media(max-width:900px){.xc{grid-column:span 12!important}.xc .slot{aspect-ratio:16/10!important}.xc,.xc.wide{grid-column:span 6}.xc.wide .slot{aspect-ratio:4/5}.xc.big{grid-column:span 12;grid-row:auto}.xc.big .slot{aspect-ratio:16/11}.xc .ov{flex-direction:column;align-items:start;gap:2px;padding:12px 14px}}
+</style>
+<section class="sec" id="experience">
+  <div class="wrap">
+    <div data-sec="experience" class="sh rv"><span class="en">Experience</span><h2>손끝으로 만나는 마을의 시간</h2><p>자수, 소반, 로컬음식으로 몸과 마음을 쉬어 가는 체험입니다. 모든 체험은 소수 정예 예약제로 운영하며, 예약 없이는 입장할 수 없습니다.</p></div>
+    <div class="xgrid" id="expGrid"></div>
+  </div>
+</section>
+
+<style>
+.life{background:var(--blue)}
+.seasons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px}
+.season{position:relative;aspect-ratio:3/4.4;overflow:hidden}
+.season .slot{position:absolute;inset:0;background:var(--bg)}.season:nth-child(2) .slot{background:var(--mint)}.season:nth-child(3) .slot{background:var(--paper)}.season:nth-child(4) .slot{background:var(--blue2)}
+.season:hover .slot img{transform:scale(1.06)}
+.season .t{position:absolute;inset:auto 0 0;padding:22px}.season .t h3{font-size:24px}
+.season.has-photo .t{color:#fff;background:linear-gradient(0deg,rgba(20,28,30,.6),transparent)}.season.has-photo .en{color:#e4eef2}
+@media(max-width:860px){.seasons{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.near{margin-top:clamp(60px,8vw,100px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,90px)}
+.near h3{font-size:clamp(26px,3vw,36px);margin:10px 0 18px}
+.plist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.plist li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:18px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.plist .slot{width:64px;height:64px;border-radius:50%}.plist .slot .hint{display:none}.plist b{font-family:var(--serif);font-size:19px;display:block}.plist small{color:var(--mute);font-size:14px}
+@media(max-width:860px){.near{grid-template-columns:1fr}}
+</style>
+<section class="sec life" id="life">
+  <div class="wrap">
+    <div data-sec="seasons" class="sh rv"><span class="en">Seasons</span><h2>계절마다 다른 얼굴의 마을</h2><p>산자락과 한옥 마당에 계절이 차례로 머뭅니다.</p></div>
+  </div>
+  <div class="seasons rv" id="seasons"></div>
+  <div class="wrap near" id="near" hidden>
+    <div class="rv"><span class="en">Around the Village</span><h3>마을 가까이,<br>함께 둘러볼 곳</h3></div>
+    <ul class="plist rv" id="places"></ul>
+  </div>
+</section>
+
+<style>
+.filters{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:34px;padding-bottom:4px}
+.filters button{flex:none;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:14.5px;transition:.3s}
+.filters button[aria-pressed=true]{background:var(--btn);border-color:var(--btn);color:#fff}
+.gg{columns:4 240px;column-gap:14px}
+.gi{break-inside:avoid;margin:0 0 14px;display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in;position:relative;overflow:hidden;color:var(--ink)}
+.gi .slot{width:100%}.gi:hover .slot img{transform:scale(1.05)}.gi.hide{display:none}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(18,24,26,.94);display:none;align-items:center;justify-content:center;padding:60px 16px;color:#f3f5f2}
+.lb.open{display:flex;animation:fade .35s ease}@keyframes fade{from{opacity:0}}
+.lb figure{margin:0;width:min(1100px,100%);display:grid;gap:14px}.lb .slot{width:100%;aspect-ratio:3/2;max-height:76vh}.lb .slot img{object-fit:contain}
+.lb figcaption{display:flex;justify-content:space-between;gap:16px;font-size:14px;opacity:.85}
+.lb button{position:absolute;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(20,28,30,.4);color:inherit;font-size:20px}
+.lb .lx{top:16px;right:16px}.lb .lp{left:16px;top:50%;translate:0 -50%}.lb .ln{right:16px;top:50%;translate:0 -50%}
+@media(max-width:700px){.lb .lp,.lb .ln{top:auto;bottom:16px;translate:none}.gg{columns:2 140px;column-gap:10px}.gi{margin-bottom:10px}}
+</style>
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div data-sec="gallery" class="sh rv"><span class="en">Gallery</span><h2>마을의 장면들</h2><p>사진을 누르면 크게 볼 수 있습니다.</p></div>
+    <div class="filters" id="filters" role="group" aria-label="갤러리 분류"></div>
+    <div class="gg" id="gg"></div>
+  </div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+  <button class="lx" id="lx" aria-label="닫기">×</button><button class="lp" id="lp" aria-label="이전 사진">←</button><button class="ln" id="ln" aria-label="다음 사진">→</button>
+  <figure><div class="slot" id="lbSlot"></div><figcaption><span id="lbCap"></span><span id="lbNum"></span></figcaption></figure>
+</div>
+
+<style>
+.res{background:var(--mint2)}
+.rbox{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:stretch}
+.rmain{background:var(--bg);padding:clamp(30px,4vw,56px);display:flex;flex-direction:column;gap:18px}
+.rmain h3{font-size:clamp(26px,3vw,36px)}.rmain p{margin:0;color:var(--mute)}
+.rsteps{list-style:none;margin:6px 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.rsteps li{display:grid;grid-template-columns:2.2em minmax(0,1fr);padding:14px 0;border-bottom:1px solid var(--line)}.rsteps b{font-family:var(--en);font-style:italic;font-weight:500;color:var(--dblue);font-size:20px;line-height:1.4}
+.rmain .btn{align-self:flex-start;min-height:56px;padding:0 34px;font-size:16px}
+.rside{display:grid;gap:2px;align-content:start}
+.rcard{background:color-mix(in srgb,var(--bg) 60%,transparent);padding:24px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;text-decoration:none;transition:background .35s}
+.rcard:hover{background:var(--bg)}.rcard h4{margin:0;font-family:var(--serif);font-size:20px}.rcard span{font-size:14px;color:var(--mute)}.rcard i{font-style:normal;color:var(--dblue2)}
+.rinfo{margin:0;display:grid;grid-template-columns:7em minmax(0,1fr);padding:10px 28px;background:color-mix(in srgb,var(--bg) 60%,transparent)}
+.rlinks{display:flex;gap:8px;flex-wrap:wrap;padding:16px 0 0}.rlinks .btn{min-height:44px;padding:0 20px;font-size:14px;border-color:var(--line)}
+.rinfo dt,.rinfo dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}.rinfo dt{color:var(--sage2)}
+@media(max-width:900px){.rbox{grid-template-columns:1fr}}
+</style>
+<section class="sec res" id="reserve">
+  <div class="wrap">
+    <div data-sec="reserve" class="sh rv"><span class="en">Reservation</span><h2>예약과 문의</h2><p>하얀민들레마을과 더인옥 THE INOK의 숙박·체험 예약은 네이버 예약에서 받고 있습니다.</p></div>
+    <div class="rbox rv">
+      <div class="rmain">
+        <span class="en">Naver Booking</span>
+        <h3>네이버로 예약하고 문의하기</h3>
+        <ol class="rsteps"><li><b>i</b><span>네이버 예약 페이지에서 숙소 또는 체험을 선택합니다.</span></li><li><b>ii</b><span>날짜와 인원을 고르고 예약 가능 여부를 확인합니다.</span></li><li><b>iii</b><span>소수 정예 예약제로 운영합니다. <strong>예약 없이는 방문·입장할 수 없습니다.</strong></span></li></ol>
+        <a class="btn pri book" href="#">네이버 예약 바로가기 <span class="ar">→</span></a>
+      </div>
+      <div class="rside">
+        <a class="rcard book" href="#"><div><h4>숙박 예약</h4><span id="stayList">한지붕 세가족 · 한지붕 두가족 · 사랑채</span></div><i>→</i></a>
+        <a class="rcard book" href="#"><div><h4>체험 예약</h4><span id="expList">자수테라피 · 소반 · 염색 · 하얀민들레 도시락</span></div><i>→</i></a>
+        <a class="rcard tel" href="#"><div><h4>전화 문의</h4><span id="telTxt"></span></div><i>→</i></a>
+        <dl class="rinfo" id="infoList" hidden></dl>
+        <div class="rlinks"><a class="btn map" href="#">네이버 지도</a><a class="btn blog" href="#">블로그</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+.detail{display:none;background:var(--bg);min-height:100vh}
+body.dv #home{display:none}body.dv .detail{display:block}body.dv header{background:color-mix(in srgb,var(--bg) 92%,transparent);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.dhero{margin-top:76px;height:min(66vh,620px);position:relative}.dhero .slot{position:absolute;inset:0}
+.dhero .wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:44px;pointer-events:none}.dhero .wrap a{pointer-events:auto}
+.dhero .slot .hint{place-content:start center;padding-top:12%}
+.dhero.has-photo{color:#fff}.dhero.has-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,28,30,.6),transparent 60%)}
+.dhero h1{font-size:clamp(38px,5.6vw,68px)}.back{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;color:inherit;text-decoration:none;font-size:14px;opacity:.85;min-height:44px}
+.dbody{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(36px,6vw,90px);padding:clamp(60px,8vw,100px) 0}
+.dbody h2{font-size:clamp(24px,2.8vw,32px);margin:0 0 18px}.dbody p{color:var(--mute)}
+.thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:30px 0}.thumbs .slot{aspect-ratio:1}
+.spec{list-style:none;margin:0 0 30px;padding:0;border-top:1px solid var(--line)}.spec li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}.spec li span:first-child{color:var(--mute);font-size:15px}
+.aside{position:sticky;top:100px;align-self:start;background:var(--mint);padding:clamp(26px,3vw,38px);display:grid;gap:14px}
+.aside h3{font-size:24px}.aside .btn{width:100%}.aside p{margin:0;font-size:14.5px;color:var(--mute)}
+.others{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding-bottom:110px}
+.others a{text-decoration:none;display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;align-items:center}.others .slot{aspect-ratio:1}.others .slot .hint{display:none}.others b{font-family:var(--serif);font-size:20px}
+@media(max-width:860px){.dbody{grid-template-columns:1fr}.aside{position:static}.others{grid-template-columns:1fr}}
+</style>
+<article class="detail" id="detail" aria-live="polite"></article>
+
+<style>
+.modal{position:fixed;inset:0;z-index:70;background:rgba(18,24,26,.5);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex;animation:fade .35s ease}
+.mbox{background:var(--bg);width:min(900px,100%);max-height:90vh;overflow:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);position:relative;animation:up .5s cubic-bezier(.2,.7,.2,1)}@keyframes up{from{transform:translateY(30px)}}
+.mbox>.slot{min-height:100%;aspect-ratio:4/5}.mtext{padding:clamp(28px,4vw,50px);display:flex;flex-direction:column;gap:14px}
+.mtext h3{font-size:clamp(26px,3vw,34px)}.mtext p{margin:0;color:var(--mute)}
+.mx{position:absolute;top:10px;right:10px;width:46px;height:46px;border-radius:50%;border:0;background:var(--bg);color:var(--ink);font-size:24px;z-index:2}
+@media(max-width:760px){.modal{padding:0;align-items:flex-end}.mbox{grid-template-columns:1fr;max-height:92vh}.mbox>.slot{aspect-ratio:16/10;min-height:0}}
+</style>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle"><div class="mbox"><button class="mx" id="mx" aria-label="닫기">×</button><div class="slot" id="mSlot"></div><div class="mtext" id="mText"></div></div></div>
+
+<style>
+footer{background:#343B3A;color:rgba(240,244,240,.72);padding:70px 0 120px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:40px}
+footer b.f{font-family:var(--serif);font-size:24px;color:#f6f5ef;display:block;margin-bottom:8px}footer p{margin:0 0 6px}footer h4{color:#bcd3c4;font-weight:500;margin:0 0 12px;font-size:14px}
+footer .en{color:#b9cad6;font-size:17px}footer a{text-decoration:none}footer a:hover{color:#fff}footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.copy{grid-column:1/-1;border-top:1px solid rgba(240,244,240,.12);padding-top:22px;font-size:13px}
+@media(max-width:800px){footer .wrap{grid-template-columns:1fr}}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;grid-template-columns:1fr 1.7fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(12px);box-shadow:0 -1px 0 var(--line);transform:translateY(110%);transition:transform .45s}
+.mbar.show{transform:none}.mbar .btn{min-height:52px;padding:0 12px}.mbar .btn:first-child{border-color:var(--line)}
+@media(max-width:960px){.mbar{display:grid}}
+.ftop{position:fixed;right:20px;bottom:24px;z-index:54;width:56px;height:56px;border-radius:50%;background:var(--btn);color:#fff;display:grid;place-items:center;text-decoration:none;opacity:0;pointer-events:none;transition:opacity .4s,transform .4s;box-shadow:0 8px 24px rgba(78,106,91,.3);font-size:14px;font-weight:700}
+.ftop.show{opacity:1;pointer-events:auto}.ftop:hover{transform:translateY(-3px)}@media(max-width:960px){.ftop{display:none}}
+</style>
+<footer>
+  <div class="wrap">
+    <div><b class="f">하얀민들레마을</b><p class="en" id="fEn" style="margin-bottom:16px">White Dandelion Village &nbsp;·&nbsp; Stay by THE INOK 더인옥</p><div id="fInfo"></div></div>
+    <div><h4>둘러보기</h4><ul><li><a href="#about">마을 이야기</a></li><li><a href="#stay">머무름</a></li><li><a href="#experience">체험</a></li><li><a href="#gallery">갤러리</a></li></ul></div>
+    <div><h4>예약 · 문의</h4><ul><li><a class="book" href="#">네이버 예약</a></li><li><a class="map" href="#">오시는 길</a></li><li><a class="blog" href="#">블로그</a></li></ul></div>
+    <div class="copy">© 하얀민들레마을 · THE INOK. All rights reserved.</div>
+  </div>
+</footer>
+<nav class="mbar" id="mbar" aria-label="빠른 예약"><a class="btn tel" href="#">전화 문의</a><a class="btn pri book" href="#">네이버로 예약하기</a></nav>
+<a class="ftop book" id="ftop" href="#" aria-label="네이버 예약으로 이동">예약</a>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+{
+  "info": {
+    "name": "하얀민들레마을",
+    "brand": "THE INOK 더인옥",
+    "address": "충북 보은군 회인면 부수2길 26-17 위한옥",
+    "tel": "010-5129-2509",
+    "hours": "오전 10:30 ~ 오후 4:00",
+    "closed": "동절기에만 매주 화요일 휴무",
+    "amenities": "무선 인터넷 · 반려동물 동반 · 주차",
+    "booking": "https://naver.me/xVRubiqQ",
+    "blog": "https://blog.naver.com/jio2509",
+    "checkin": "",
+    "checkout": "",
+    "business": ""
+  },
+  "menu": [
+    {
+      "label": "마을 이야기",
+      "en": "About",
+      "target": "마을 이야기",
+      "show": true
+    },
+    {
+      "label": "머무름",
+      "en": "Stay",
+      "target": "숙소",
+      "show": true
+    },
+    {
+      "label": "체험",
+      "en": "Experience",
+      "target": "체험",
+      "show": true
+    },
+    {
+      "label": "마을의 계절",
+      "en": "Seasons",
+      "target": "계절",
+      "show": true
+    },
+    {
+      "label": "갤러리",
+      "en": "Gallery",
+      "target": "갤러리",
+      "show": true
+    },
+    {
+      "label": "예약 안내",
+      "en": "Reservation",
+      "target": "예약 안내",
+      "show": true
+    }
+  ],
+  "design": {
+    "background": "#FAFAF6",
+    "mint": "#DCE9DF",
+    "blue": "#B8CDD2",
+    "sage": "#8FA99A",
+    "text": "#343B3A",
+    "button": "#5E7A6B",
+    "titleSize": "기본"
+  }
+}
