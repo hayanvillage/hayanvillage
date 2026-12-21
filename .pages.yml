@@ -1,0 +1,206 @@
+# 하얀민들레마을 · THE INOK 관리 화면 설정 (Pages CMS)
+# 이 파일은 관리 화면에 어떤 입력 칸이 보일지 정합니다. 수정할 필요가 없습니다.
+
+media:
+  input: images
+  output: /images
+
+content:
+  - name: info
+    label: "① 기본 정보 (주소 · 전화 · 운영시간)"
+    type: file
+    path: content/info.json
+    fields:
+      - name: info
+        label: 기본 정보
+        type: object
+        fields:
+          - { name: name, label: 마을 이름, type: string }
+          - { name: brand, label: 숙박·공간 브랜드, type: string }
+          - { name: address, label: 주소, type: string }
+          - { name: tel, label: 전화번호, type: string }
+          - { name: hours, label: 운영시간, type: string }
+          - { name: closed, label: 휴무일, type: string, description: "비워 두면 홈페이지에 표시되지 않습니다." }
+          - { name: amenities, label: 편의시설, type: string }
+          - { name: booking, label: 네이버 예약 주소, type: string, description: "모든 예약 버튼이 이 주소로 연결됩니다. https:// 로 시작해야 합니다." }
+          - { name: blog, label: 블로그 주소, type: string }
+          - { name: checkin, label: 체크인 시간, type: string, description: "예: 오후 3시. 비워 두면 표시되지 않습니다." }
+          - { name: checkout, label: 체크아웃 시간, type: string }
+          - { name: business, label: 사업자 정보, type: string, description: "상호 · 대표자 · 사업자등록번호 (푸터에 표시)" }
+      - name: menu
+        label: 상단 메뉴
+        description: "끌어서 순서를 바꾸고, '보이기'를 끄면 메뉴와 해당 섹션이 함께 숨겨집니다."
+        type: object
+        list: true
+        fields:
+          - { name: label, label: 메뉴 이름, type: string }
+          - { name: en, label: 영문 이름, type: string }
+          - name: target
+            label: 연결할 섹션
+            type: select
+            options:
+              values: [마을 이야기, 숙소, 체험, 계절, 갤러리, 예약 안내]
+          - { name: show, label: 보이기, type: boolean, default: true }
+      - name: design
+        label: 디자인 (색상 · 제목 크기)
+        type: object
+        fields:
+          - { name: background, label: 배경색, type: string, description: "#FAFAF6 같은 색상 코드" }
+          - { name: mint, label: 라이트 민트, type: string }
+          - { name: blue, label: 더스티 블루, type: string }
+          - { name: sage, label: 세이지 그린, type: string }
+          - { name: text, label: 글자색, type: string }
+          - { name: button, label: 버튼색, type: string }
+          - name: titleSize
+            label: 제목 글자 크기
+            type: select
+            options:
+              values: [작게, 기본, 크게]
+
+  - name: main
+    label: "② 메인 화면 · 마을 소개"
+    type: file
+    path: content/main.json
+    fields:
+      - name: hero
+        label: 메인 화면
+        type: object
+        fields:
+          - { name: kicker, label: 작은 머리글, type: string }
+          - { name: title, label: 큰 제목, type: text, description: "줄을 바꾸면 홈페이지에서도 줄이 바뀝니다." }
+          - { name: subtitle, label: 영문 문구, type: string }
+          - { name: note, label: 안내 문구, type: string }
+          - { name: photos, label: "메인 사진 (여러 장이면 자동 슬라이드)", type: image, list: true, description: "가로 사진, 가로 2400px 이상 권장 · 파일 하나 2MB 안팎 권장" }
+      - name: about
+        label: 마을 소개
+        type: object
+        fields:
+          - { name: en, label: 영문 머리글, type: string }
+          - { name: title, label: 제목, type: text }
+          - { name: body, label: 소개 글, type: text, description: "빈 줄을 한 줄 넣으면 문단이 나뉩니다." }
+          - { name: photo1, label: 큰 사진, type: image }
+          - { name: photo2, label: 작은 사진, type: image }
+          - name: story
+            label: 소개 카드 (3개)
+            type: object
+            list: true
+            fields:
+              - { name: en, label: 영문 머리글, type: string }
+              - { name: title, label: 제목, type: string }
+              - { name: text, label: 설명, type: text }
+              - { name: photo, label: 사진, type: image }
+      - name: sections
+        label: 섹션 제목과 안내 문구
+        type: object
+        fields:
+          - name: stay
+            label: 숙소 섹션
+            type: object
+            fields:
+              - { name: en, label: 영문 머리글, type: string }
+              - { name: title, label: 제목, type: string }
+              - { name: intro, label: 안내 문구, type: text }
+          - name: experience
+            label: 체험 섹션
+            type: object
+            fields:
+              - { name: en, label: 영문 머리글, type: string }
+              - { name: title, label: 제목, type: string }
+              - { name: intro, label: 안내 문구, type: text }
+          - name: seasons
+            label: 계절 섹션
+            type: object
+            fields:
+              - { name: en, label: 영문 머리글, type: string }
+              - { name: title, label: 제목, type: string }
+              - { name: intro, label: 안내 문구, type: text }
+          - name: gallery
+            label: 갤러리 섹션
+            type: object
+            fields:
+              - { name: en, label: 영문 머리글, type: string }
+              - { name: title, label: 제목, type: string }
+              - { name: intro, label: 안내 문구, type: text }
+          - name: reserve
+            label: 예약 섹션
+            type: object
+            fields:
+              - { name: en, label: 영문 머리글, type: string }
+              - { name: title, label: 제목, type: string }
+              - { name: intro, label: 안내 문구, type: text }
+
+  - name: stays
+    label: "③ 숙소 (요금 · 인원 · 사진)"
+    type: file
+    path: content/stays.json
+    fields:
+      - name: stays
+        label: 숙소
+        description: "모든 요금은 1박 기준으로 표시됩니다. '보이기'를 끄면 홈페이지에서 숨겨집니다."
+        type: object
+        list: true
+        fields:
+          - { name: name, label: 숙소 이름, type: string }
+          - { name: en, label: 영문 이름, type: string }
+          - { name: desc, label: 숙소 소개, type: text }
+          - { name: weekdayLabel, label: "평일 표기 (예: 평일, 주중)", type: string }
+          - { name: weekday, label: "평일 요금 (예: 600,000원)", type: string }
+          - { name: weekendLabel, label: "주말 표기 (예: 주말(금·토·일) · 공휴일)", type: string }
+          - { name: weekend, label: 주말·공휴일 요금, type: string }
+          - { name: max, label: "최대 인원 (예: 8명)", type: string }
+          - { name: extra, label: "추가 인원 (예: 1인당 30,000원 / 인원 추가 불가)", type: string }
+          - { name: photo, label: 대표 사진, type: image }
+          - { name: photos, label: 객실 사진 (상세 페이지), type: image, list: true }
+          - { name: show, label: 보이기, type: boolean, default: true }
+
+  - name: experiences
+    label: "④ 체험 (이름 · 가격 · 설명 · 사진)"
+    type: file
+    path: content/experiences.json
+    fields:
+      - name: experiences
+        label: 체험
+        description: "'보이기'를 끄면 홈페이지에서 숨겨집니다."
+        type: object
+        list: true
+        fields:
+          - { name: name, label: 체험 이름, type: string }
+          - { name: en, label: 영문 이름, type: string }
+          - { name: price, label: "요금 (예: 15,000원)", type: string }
+          - { name: desc, label: 체험 설명, type: text }
+          - { name: time, label: 소요 시간, type: string }
+          - { name: people, label: 인원, type: string }
+          - { name: photo, label: 사진, type: image }
+          - { name: show, label: 보이기, type: boolean, default: true }
+
+  - name: photos
+    label: "⑤ 갤러리 · 계절 사진"
+    type: file
+    path: content/photos.json
+    fields:
+      - name: gallery
+        label: 갤러리
+        description: "'추가'로 사진을 늘리고, 휴지통으로 삭제합니다. 끌어서 순서를 바꿀 수 있습니다."
+        type: object
+        list: true
+        fields:
+          - { name: photo, label: 사진, type: image }
+          - name: category
+            label: 분류
+            type: select
+            options:
+              values: [자연 풍경, 숙박시설, 체험 활동, 계절 풍경, 방문객]
+          - { name: caption, label: 사진 설명, type: string }
+          - name: shape
+            label: 모양
+            type: select
+            options:
+              values: [가로, 세로, 정사각]
+      - name: seasons
+        label: 계절 사진 (봄 · 여름 · 가을 · 겨울)
+        type: object
+        list: true
+        fields:
+          - { name: en, label: 영문, type: string }
+          - { name: title, label: 계절, type: string }
+          - { name: photo, label: 사진, type: image }
